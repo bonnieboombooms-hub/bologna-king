@@ -1,0 +1,1 @@
+bolognamalarkey.com fresh sandbox export + existing PWA assets/sw.js/manifest. Upload all, lowercase assets/. Verify .info cross-link (Night Yard/Gazette) - none found in export text; phone install check after deploy.
