@@ -1,7 +1,7 @@
 /* Bologna King service worker: makes the game installable and lets the
    installed app open offline. Lives in assets/ with the manifest and
    icons; paths below are relative to this file. */
-var CACHE = "bologna-king-v2";
+var CACHE = "bologna-king-v3";
 /* Works from assets/sw.js or copied to the site root as sw.js */
 var IN_ASSETS = /\/assets\/sw\.js$/.test(self.location.pathname);
 var ROOT = IN_ASSETS ? "../" : "./";
